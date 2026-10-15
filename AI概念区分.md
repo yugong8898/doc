@@ -37,7 +37,7 @@ Prompt (提示词)       → 便签纸，临时写的指令，用完就扔
 临时写的一段指令，告诉 AI 这次要干什么。
 
 - **特点**：一次性、临时性、每次手写
-- **项目中的例子**：`.md/prompts/role-coder.md` 就是 prompt，在对话里 `@role-coder.md` 引用它
+- **项目中的例子**：`.cursor/prompts/role-coder.md` 就是 prompt，在对话里 `@role-coder.md` 引用它（2026-10-15 由 `.md/prompts/` 迁入 `.cursor/prompts/`）
 - **缺点**：每次都要手动引用，容易忘，格式不统一
 
 ### 3. Skill（技能）— 工具箱
@@ -121,7 +121,7 @@ Retrieval-Augmented Generation：给 LLM **外挂一个知识库**，先检索�
 ```
 Agent（AI 助手）
 ├── 自动读取 → .cursor/rules/*.mdc / .qoder/rules/（项目规则，每次生效）
-├── 手动引用 → .md/prompts/role-xxx.md（Prompt，按需引用）
+├── 手动引用 → .cursor/prompts/role-xxx.md（Prompt，按需引用）
 ├── 斜杠命令 → .qoder/skills/xxx（Skill，按需触发）
 ├── 派子智能体 → CodeReview / Debug（Sub Agent，专用任务）
 ├── 循环执行 → 每个 Agent 内部靠 Loop 反复「思考→行动→观察」直到收敛

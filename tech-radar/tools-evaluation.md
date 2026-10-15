@@ -82,7 +82,7 @@ spec-kit 可理解为规格工具包，可能用于将需求、任务、验收�
 
 ### 2. 对 WLYD 的潜在价值
 
-WLYD 已有 `.md/prompts/` 角色体系、`.cursor/skills/` 工作流、`.cursor/rules/*.mdc` 执行规范。spec-kit 类工具可能在以下方面有价值：
+WLYD 已有 `.cursor/prompts/` 角色体系（2026-10-15 由 `.md/prompts/` 迁入）、`.cursor/skills/` 工作流、`.cursor/rules/*.mdc` 执行规范。spec-kit 类工具可能在以下方面有价值：
 
 - 把需求拆解、方案、开发、审查、提测清单结构化。
 - 让 AI Agent 按固定规格生成任务和验收标准。
@@ -148,7 +148,7 @@ madge 是一个 JavaScript / TypeScript 依赖分析工具，可以扫描文件�
 1. 持续使用 Obsidian 增强 `.repoWiki/` 检索体验。
 2. 建立技术雷达每日精选，持续观察 AI Coding、前端工程化和工具链信息。
 3. 对 madge 做小范围试点，验证依赖图对影响范围分析是否有帮助。
-4. 观察 spec-kit 类工具是否能融合现有 `.md/prompts/` 角色体系。
+4. 观察 spec-kit 类工具是否能融合现有 `.cursor/prompts/` 角色体系。
 5. 暂缓 OpenSpec 和重型 Graphify，等待明确场景。
 
 ---
